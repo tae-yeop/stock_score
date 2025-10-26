@@ -1,0 +1,27 @@
+[project]
+name = "stock-score-api"
+version = "0.1.0"
+description = "FastAPI backend for Stock Score MVP"
+requires-python = ">=3.10"
+dependencies = [
+	"fastapi==0.115.0",
+	"uvicorn[standard]==0.30.0",
+	"pydantic==2.8.2",
+	"redis==5.0.7",
+	"httpx==0.27.0",
+	"aiohttp>=3.12.15",
+	"beautifulsoup4>=4.13.5",
+]
+
+[project.optional-dependencies]
+dev = [
+	"pytest==8.3.2",
+	"pytest-asyncio==0.23.8",
+]
+
+[build-system]
+requires = ["hatchling>=1.18.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

@@ -1,0 +1,30 @@
+# Node
+node_modules/
+.next/
+dist/
+.turbo/
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+*.pyo
+
+# Env
+.env
+.env.*
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+.coverage*
